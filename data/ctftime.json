@@ -86,7 +86,7 @@
       "uid": "ctftime-3367",
       "title": "niteCTF 2026",
       "category": "ctf",
-      "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more! ~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a> Industry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
+      "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more! Join the official discord for updates: https://discord.gg/jw8bdf3Hw4 ~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a> Industry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
       "organizer": "Cryptonite",
       "location": "Online",
       "url": "https://nitectf.cryptonitemit.in/",
@@ -95,7 +95,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "27be115b72e0953c73ecec9602e33fd898f19534"
+      "hash": "21d02447790de57a71af336b4802fb897ff10820"
     },
     {
       "source": "ctftime",
