@@ -1,22 +1,6 @@
 {
-  "count": 19,
+  "count": 18,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3509",
-      "title": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
-      "category": "ctf",
-      "description": "The 2026 Qiangwang Challenge on Cyber Mimic Defense Finals is the on-site final round of the 9th Qiangwang International Elite Challenge on Cyber Mimic Defense in Nanjing, China. Qualified and invited teams conduct security research on physical targets within the competition scope across six tracks. Judges evaluate the teams’ technical reports under the competition rules.",
-      "organizer": "LoveFromMimic",
-      "location": "Nanjing, China",
-      "url": "https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration",
-      "starts_at": "2026-12-03T04:00:00.000Z",
-      "ends_at": "2026-12-06T04:00:00.000Z",
-      "tags": [
-        "hack quest"
-      ],
-      "hash": "b11bb8c7341a0e42a3cf9a35327907bc131e4e48"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3518",
@@ -246,7 +230,7 @@
       "uid": "ctftime-3511",
       "title": "THE FINAL EXPLOIT CTF 2026—QUALIFIERS",
       "category": "ctf",
-      "description": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $3,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $3 MILLION+ in exclusive rewards. • 45+ global sponsors and industry leaders. • 48 hours of real-world cybersecurity challenges. • 70 teams advancing to the Grand Final in Jordan. • Exclusive rewards beyond the winning teams. ━━━━━━━━━━━━━━━━━━━━━━━━ 100% FREE • ONLINE • WORLDWIDE December 29–31, 2026 REGISTER NOW: https://voidteamjo.com/ ONE LAST FLAG. ONE FINAL EXPLOIT. Don't just compete. Make history.",
+      "description": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $3,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $3 MILLION+ in exclusive rewards. • 45+ global sponsors and industry leaders. • 48 hours of real-world cybersecurity challenges. • 70 teams advancing to the Grand Final in Jordan. • Exclusive rewards beyond the winning teams. ━━━━━━━━━━━━━━━━━━━━━━━━ 100% FREE • ONLINE • WORLDWIDE December 29–31, 2026 REGISTER NOW: https://voidteamjo.com/ Discord: https://discord.gg/teamvoid ONE LAST FLAG. ONE FINAL EXPLOIT. Don't just compete. Make history.",
       "organizer": "OxV01D",
       "location": "Online",
       "url": "https://voidteamjo.com/",
@@ -255,7 +239,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "8a559573e442f20f2a9bcaed780f5e6f4bf1cd69"
+      "hash": "3e2348dd76a0086d25d049afd738f3535774e8eb"
     },
     {
       "source": "ctftime",
