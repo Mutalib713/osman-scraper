@@ -1,22 +1,6 @@
 {
-  "count": 18,
+  "count": 19,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3518",
-      "title": "TUCTF 2026",
-      "category": "ctf",
-      "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
-      "organizer": "ascii overflow",
-      "location": "Online",
-      "url": "https://tuctf.com/",
-      "starts_at": "2026-12-04T10:00:00.000Z",
-      "ends_at": "2026-12-06T18:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "a49ef99aa2cc83efc46a8eeaf2c7b79fae5ab9a4"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3450",
@@ -54,7 +38,7 @@
       "uid": "ctftime-3519",
       "title": "Human vs Machine 01",
       "category": "ctf",
-      "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records, and every level's winners earn the same prizes. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the prizes and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.",
+      "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the titles and the records. Hosted by the Little Hot Peppers on OpenPandora Arena. Event Discord — join the OpenPandora Arena: https://discord.gg/Bw6W5kqCqC (announcements, team-finding, and support during the event).",
       "organizer": "Little Hot Peppers",
       "location": "Online",
       "url": "https://ctf.openpandora.tech/",
@@ -63,7 +47,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "7c3e900b6ad10bb57a14af1c09b5cfdf5c9ce21a"
+      "hash": "f96571168e9ae6a822786c50cb8fb5ed2c7a9726"
     },
     {
       "source": "ctftime",
@@ -131,10 +115,26 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3523",
+      "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
+      "category": "ctf",
+      "description": "Root the Night is a two-hour, on-site team CTF hosted by the OffSec UAE Chapter as part of our community night in Dubai. It is open to all skill levels, whether you're working toward your first OffSec certification or already have a few. Format Teams of up to 3 members get five boot2root machines ranging from Easy to Hard, all going live at 6:00 PM GST. Each machine has a user flag (initial access) and a root flag (full compromise), scored separately, so every bit of progress counts toward the leaderboard. Areas covered - Enumeration and reconnaissance - Web application exploitation - Linux and Windows privilege escalation - Active Directory Rules The use of AI tools (ChatGPT, Claude, Copilot or any other LLM) is strictly banned. Teams found using AI will be disqualified. Event details Date: 18 December 2026 Doors open: 5:45 PM GST, CTF runs 6:00 PM to 8:00 PM GST, event ends 8:30 PM GST Venue: in5 Tech, King Salman Bin Abdulaziz Al Saud St, near the Tram Station and Al Sufouh, Dubai, UAE",
+      "organizer": "OffSec UAE Chapter",
+      "location": "UAE, Dubai",
+      "url": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
+      "starts_at": "2026-12-18T14:00:00.000Z",
+      "ends_at": "2026-12-18T16:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "61bbf783700a09c106d2c97f393435649f1bf413"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3520",
       "title": "Securinets CTF Finals 2026",
       "category": "ctf",
-      "description": "Securinets CTF Finals 2026 is the on-site final of the Securinets CTF Quals, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded 2003). The top teams from Securinets CTF Quals 2026 compete in person at INSAT, Tunis, on December 19–20, 2026. Sponsored by Altered Security, TryHackMe, Hex-Rays, .xyz, CyberDefenders, Hackviser and No Starch Press, with the support of our partner companies.",
+      "description": "Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026. 20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the MENA bracket and the top 10 of the international bracket. The quals, held online on October 17–18, 2026, gathered 2,715 players in 1,072 teams from 88 countries. Format: this year's finals come with a brand-new format. We are keeping the details under wraps for now, so stay tuned! Sponsored by ITVT, Yogosha, Hex-Rays, VamiSec, Altered Security, CyberDefenders, Hackviser, No Starch Press, .xyz, Orange Tunisie, TryHackMe and Caido. More information: https://ctf.securinets.tn",
       "organizer": "Securinets",
       "location": "INSAT University, Tunis, Tunisia",
       "url": "https://ctf.securinets.tn/",
@@ -143,7 +143,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "e48cab90dadf8e0d424983849510dcadea80e269"
+      "hash": "ff7a7e470ef501a71d023d1210a68e44f48b25f9"
     },
     {
       "source": "ctftime",
@@ -166,7 +166,7 @@
       "uid": "ctftime-3472",
       "title": "BackdoorCTF 2026",
       "category": "ctf",
-      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infrastructure Sponsored by: - Google Cloud (https://goo.gle/ctfsponsorship) Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy Hacking!",
+      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a> Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy Hacking!",
       "organizer": "InfoSecIITR",
       "location": "Online",
       "url": "https://backdoor.infoseciitr.in/",
@@ -175,7 +175,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "8ebded9033cbc319a54613f510771e1b826771fe"
+      "hash": "69cb758d52f4e928da3c9f207e95de2520e0beb8"
     },
     {
       "source": "ctftime",
@@ -228,7 +228,7 @@
     {
       "source": "ctftime",
       "uid": "ctftime-3511",
-      "title": "THE FINAL EXPLOIT CTF 2026—QUALIFIERS",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
       "category": "ctf",
       "description": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $3,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $3 MILLION+ in exclusive rewards. • 45+ global sponsors and industry leaders. • 48 hours of real-world cybersecurity challenges. • 70 teams advancing to the Grand Final in Jordan. • Exclusive rewards beyond the winning teams. ━━━━━━━━━━━━━━━━━━━━━━━━ 100% FREE • ONLINE • WORLDWIDE December 29–31, 2026 REGISTER NOW: https://voidteamjo.com/ Discord: https://discord.gg/teamvoid ONE LAST FLAG. ONE FINAL EXPLOIT. Don't just compete. Make history.",
       "organizer": "OxV01D",
@@ -239,7 +239,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "3e2348dd76a0086d25d049afd738f3535774e8eb"
+      "hash": "e29fd2ac9ad707d114e8a6f45051da29c7cfe2e1"
     },
     {
       "source": "ctftime",
@@ -272,6 +272,22 @@
         "jeopardy"
       ],
       "hash": "66940e65fdc3731730d54affb2f86e42d77d49a9"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3530",
+      "title": "Rawstrix CTF 2027",
+      "category": "ctf",
+      "description": "Rawstrix CTF 2027, Republic Day Edition: a free, international, 24-hour online Jeopardy CTF marking India's 78th Republic Day, organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Open to players from every country, solo or in teams of up to 4. Categories: web, pwn, crypto, reverse engineering, forensics, OSINT and misc, from entry level to hard. All challenges are written and tested in house and hosted on our own platform, ctf.rawstrix.com, with dynamic scoring. Registration (free): https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST (18:29 UTC). Only registered players can sign in to the platform. Sponsors: Altered Security (Prize Partner). More sponsors will be listed on the event page as they confirm. Rules: https://rawstrix.com/ctf/#rules Contact: contact@rawstrix.com | https://t.me/rawstrix",
+      "organizer": "Rawstrix CTF",
+      "location": "Online",
+      "url": "https://rawstrix.com/ctf/",
+      "starts_at": "2027-01-26T04:30:00.000Z",
+      "ends_at": "2027-01-27T04:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "8e7f6ee93d58586a9e3f03aca0825e508cf86bf4"
     },
     {
       "source": "ctftime",
