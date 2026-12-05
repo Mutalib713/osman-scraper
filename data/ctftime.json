@@ -1,38 +1,6 @@
 {
-  "count": 19,
+  "count": 17,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3450",
-      "title": "x3CTF 2026",
-      "category": "ctf",
-      "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs! x3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
-      "organizer": "x3CTF",
-      "location": "Online",
-      "url": "https://x3c.tf/",
-      "starts_at": "2026-12-04T18:00:00.000Z",
-      "ends_at": "2026-12-06T18:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "9daaf3302caf26d3f5fec214ea290a5012f047e6"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3480",
-      "title": "bi0sCTF 2026",
-      "category": "ctf",
-      "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants. Stay tuned for official updates by following us on https://twitter.com/teambi0s.",
-      "organizer": "bi0s",
-      "location": "Online",
-      "url": "https://ctf.bi0s.in/",
-      "starts_at": "2026-12-05T05:00:00.000Z",
-      "ends_at": "2026-12-06T17:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "19adcaafb37a66e2818ec2d370aae927f50b9fc9"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3519",
