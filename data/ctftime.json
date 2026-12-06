@@ -1,22 +1,6 @@
 {
-  "count": 17,
+  "count": 16,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3519",
-      "title": "Human vs Machine 01",
-      "category": "ctf",
-      "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the titles and the records. Hosted by the Little Hot Peppers on OpenPandora Arena. Event Discord — join the OpenPandora Arena: https://discord.gg/Bw6W5kqCqC (announcements, team-finding, and support during the event).",
-      "organizer": "Little Hot Peppers",
-      "location": "Online",
-      "url": "https://ctf.openpandora.tech/",
-      "starts_at": "2026-12-05T18:00:00.000Z",
-      "ends_at": "2026-12-07T06:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "f96571168e9ae6a822786c50cb8fb5ed2c7a9726"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3367",
@@ -134,7 +118,7 @@
       "uid": "ctftime-3472",
       "title": "BackdoorCTF 2026",
       "category": "ctf",
-      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a> Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy Hacking!",
+      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) - Netlas (https://netlas.io/) - TryHackMe (https://tryhackme.com/) - Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>) Gold Sponsors: - White Knight Labs (https://whiteknightlabs.com/) - Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>) - Campfire Security (https://campfiresecurity.dk/) Silver Sponsor: - Altered Security (https://www.alteredsecurity.com/) Infrastructure Sponsored by: - Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>) Happy Hacking!",
       "organizer": "InfoSecIITR",
       "location": "Online",
       "url": "https://backdoor.infoseciitr.in/",
@@ -143,7 +127,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "69cb758d52f4e928da3c9f207e95de2520e0beb8"
+      "hash": "99cefb6b083c8f25204a8bc8d2b1065c71514447"
     },
     {
       "source": "ctftime",
