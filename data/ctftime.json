@@ -1,12 +1,12 @@
 {
-  "count": 16,
+  "count": 22,
   "events": [
     {
       "source": "ctftime",
       "uid": "ctftime-3367",
       "title": "niteCTF 2026",
       "category": "ctf",
-      "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more! Join the official discord for updates: https://discord.gg/jw8bdf3Hw4 ~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a> Industry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
+      "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more! Join the official discord for updates: https://discord.gg/jw8bdf3Hw4 ~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a> Prize Sponsor: <a href=\"http://dfsec.com\" target=\"_blank\">Dafaflow Security</a> • <a href=\"https://osec.io/\" target=\"_blank\">OtterSec</a> Industry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> • <a href=\"https://cyberwave.network/\" target=\"_blank\">Cyberwave</a> Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
       "organizer": "Cryptonite",
       "location": "Online",
       "url": "https://nitectf.cryptonitemit.in/",
@@ -15,7 +15,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "21d02447790de57a71af336b4802fb897ff10820"
+      "hash": "6214ceec4a25741b825e4fc08921b522c7025bc5"
     },
     {
       "source": "ctftime",
@@ -35,6 +35,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3532",
+      "title": "L3m0n CTF 2026 (Finals)",
+      "category": "ctf",
+      "description": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition! - Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more. - Top teams have been invited to the on-campus finals at Coimbatore to be held from December 12th to 13th, 2026. (4:30 AM – 4:30 AM GMT)",
+      "organizer": "L3m0n CTF",
+      "location": "Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore",
+      "url": "https://l3m0nctf.xyz/",
+      "starts_at": "2026-12-12T04:30:00.000Z",
+      "ends_at": "2026-12-13T04:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "1ef4b6dc4483c9a1e7430003ade5fbee03e81ec9"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3505",
       "title": "OTERIA Cyber Cup #4",
       "category": "ctf",
@@ -48,6 +64,22 @@
         "jeopardy"
       ],
       "hash": "eb00f7dddf63f0f07c95fb59d79e0b918d443a52"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3524",
+      "title": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
+      "category": "ctf",
+      "description": "SecurITy Challenge - VianuCTF 2026 is a cybersecurity competition for students, organized by the “Tudor Vianu” National College of Computer Science in Bucharest, Romania, together with the Vianu Cybersecurity Club. The event promotes cybersecurity education by helping students develop the technical skills and knowledge needed to stay safe in the digital world, while also sparking interest in the field among young people. Participants will tackle complex cybersecurity scenarios, think critically, and craft effective solutions to protect systems and data. CTF Format: Jeopardy The contest includes challenges from all major categories - Web, Pwn, Crypto, Reverse Engineering, Misc, Forensics, OSINT, and more! Don’t forget to join our Discord server (https://discord.gg/Wnwt8zUhPx) for the latest updates about the competition! Register here: https://app.cyber-edu.co/competition/security-challenge-2026 Participant categories: Seniors: open to participants aged 19 and over Juniors: open to participants under the age of 19 Schedule (GMT+2): 12th december 2026 12:00 CTF start 13th december 2026 12:00 CTF ends The duration of the competition is 24hrs (for the quals) Top 30 participants in each category qualify to the finals. Finals: 23rd of January 2027. Partners: - Orange - CyberEDU - UNBreakable România - Asociația StartEvo Sponsors: TBA Prizes: TBA",
+      "organizer": "vianu_hack",
+      "location": "Online",
+      "url": "https://vianuhack.club/",
+      "starts_at": "2026-12-12T10:00:00.000Z",
+      "ends_at": "2026-12-13T10:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "5f6cd133e7704704744a05235a443cb9defe9927"
     },
     {
       "source": "ctftime",
@@ -182,7 +214,7 @@
       "uid": "ctftime-3511",
       "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
       "category": "ctf",
-      "description": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $3,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $3 MILLION+ in exclusive rewards. • 45+ global sponsors and industry leaders. • 48 hours of real-world cybersecurity challenges. • 70 teams advancing to the Grand Final in Jordan. • Exclusive rewards beyond the winning teams. ━━━━━━━━━━━━━━━━━━━━━━━━ 100% FREE • ONLINE • WORLDWIDE December 29–31, 2026 REGISTER NOW: https://voidteamjo.com/ Discord: https://discord.gg/teamvoid ONE LAST FLAG. ONE FINAL EXPLOIT. Don't just compete. Make history.",
+      "description": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $5,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $5 MILLION+ in exclusive rewards. • 100+ global sponsors and industry leaders. • 48 hours of real-world cybersecurity challenges. • 70 teams advancing to the Grand Final in Jordan. • Exclusive rewards beyond the winning teams. ━━━━━━━━━━━━━━━━━━━━━━━━ 100% FREE • ONLINE • WORLDWIDE December 29–31, 2026 REGISTER NOW: https://voidteamjo.com/ Discord: https://discord.gg/teamvoid ONE LAST FLAG. ONE FINAL EXPLOIT. Don't just compete. Make history.",
       "organizer": "OxV01D",
       "location": "Online",
       "url": "https://voidteamjo.com/",
@@ -191,7 +223,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "e29fd2ac9ad707d114e8a6f45051da29c7cfe2e1"
+      "hash": "fb577901ddddcfdf740c5f9f442d6dcdc72b243f"
     },
     {
       "source": "ctftime",
@@ -227,10 +259,26 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3525",
+      "title": "SecurITy Challenge - VianuCTF 2026 Finals",
+      "category": "ctf",
+      "description": "This is the FINALS of the SecurITy Challenge – VianuCTF 2026. To qualify to the finals, participants need to be top30 in their category at the qualifiers: https://app.cyber-edu.co/competition/security-challenge-2026 SecurITy Challenge – VianuCTF 2026 is a cybersecurity competition for students, organized by the “Tudor Vianu” National College of Computer Science in Bucharest, Romania, together with the Vianu Cybersecurity Club. The event promotes cybersecurity education by helping students develop the technical skills and knowledge needed to stay safe in the digital world, while also sparking interest in the field among young people. Participants will tackle complex cybersecurity scenarios, think critically, and craft effective solutions to protect systems and data. CTF Format: Jeopardy The contest includes challenges from all major categories - Web, Pwn, Crypto, Reverse Engineering, Misc, Forensics, OSINT, and more! Don’t forget to join our Discord server for the latest updates about the competition! https://discord.gg/AkkWYX6mdf Participant categories: - Open Category - open to participants of ANY age. - High school category - open to participants under 18 (or still in high school) Qualifiers: 12-13 December 2026 Finals: 23rd of January 2027 Partners: - Orange - CyberEdu - UNbreakable România - Asociația StartEvo Sponsors: TBA",
+      "organizer": "vianu_hack",
+      "location": "Bucharest, Romania",
+      "url": "https://vianuhack.club/",
+      "starts_at": "2027-01-23T09:00:00.000Z",
+      "ends_at": "2027-01-23T09:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "6c645d12ec1ae60f110df015078c8f031148d3e9"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3530",
       "title": "Rawstrix CTF 2027",
       "category": "ctf",
-      "description": "Rawstrix CTF 2027, Republic Day Edition: a free, international, 24-hour online Jeopardy CTF marking India's 78th Republic Day, organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Open to players from every country, solo or in teams of up to 4. Categories: web, pwn, crypto, reverse engineering, forensics, OSINT and misc, from entry level to hard. All challenges are written and tested in house and hosted on our own platform, ctf.rawstrix.com, with dynamic scoring. Registration (free): https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST (18:29 UTC). Only registered players can sign in to the platform. Sponsors: Altered Security (Prize Partner). More sponsors will be listed on the event page as they confirm. Rules: https://rawstrix.com/ctf/#rules Contact: contact@rawstrix.com | https://t.me/rawstrix",
+      "description": "Rawstrix CTF 2027, Republic Day Edition. A free, international, 24-hour online Jeopardy CTF organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Solo or teams of up to 4, open to players from every country. Categories: web, pwn, crypto, reverse, forensics, OSINT, misc, stego, network, mobile, cloud, IoT, AI and web3, from entry level to hard. All challenges are written in house and hosted on our own platform. Partners: Altered Security (Prize Partner) and Code Review Lab (Educational Partner). Registration is free at https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST. Only registered players can sign in. Rules: https://rawstrix.com/ctf/#rules Contact: contact@rawstrix.com | https://t.me/rawstrix",
       "organizer": "Rawstrix CTF",
       "location": "Online",
       "url": "https://rawstrix.com/ctf/",
@@ -239,7 +287,23 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "8e7f6ee93d58586a9e3f03aca0825e508cf86bf4"
+      "hash": "e1b3d1d881c9311f2d75e5496ccfb3b1b23c94cf"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3533",
+      "title": "BITSCTF 2027",
+      "category": "ctf",
+      "description": "BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. The event will be fully online without needing to participate offline in any way or form. Challenge authors and core members of BITSkrieg would be forbidden to participate. Details: - Date: February 5-7, 2027 - Time: 12:00 IST (Feb 5) to 12:00 IST (Feb 7) - Duration: 48 hours Categories include all the generic CTF categories, with possibilities of out-of-the-box new challenges (depends on the time we get to make stuff). Key Rules: 1. No Maximum team size 2. Dynamic scoring system 3. Official communication via Discord 4. Valid contact information required for prizes 5. Inappropriate behavior leads to disqualification 6. Administrators' decisions are final 7. Any other information will be shared on Discord. Full rules, registration, and Discord link will be available on the official BITSCTF website. Join us to showcase your skills and compete with cybersecurity enthusiasts worldwide!",
+      "organizer": "BITSkrieg",
+      "location": "Online",
+      "url": "https://ctf.bitskrieg.in/",
+      "starts_at": "2027-02-05T06:30:00.000Z",
+      "ends_at": "2027-02-07T06:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "a6a213f06378e22e58b80d63ee3072250e6ef07d"
     },
     {
       "source": "ctftime",
@@ -256,6 +320,38 @@
         "jeopardy"
       ],
       "hash": "b9e7a6a625a3cd1ed923de9209a452c5e7a3ae59"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3528",
+      "title": "NullOrigin CTF Qualifier 2027: Space Edition",
+      "category": "ctf",
+      "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems. Challenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn. - Free to play - Online, open to everyone from any country: students, professionals and security enthusiasts - Teams of 1 to 4 players - Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST) - Duration: 12 hours Register your team: https://cyberhx.com/beyond-the-earth?registrationform Every registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
+      "organizer": "CyberXoX",
+      "location": "Online",
+      "url": "https://cyberhx.com/events/beyond-the-earth",
+      "starts_at": "2027-02-27T04:30:00.000Z",
+      "ends_at": "2027-02-27T16:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "920a344a7c759282809400215ee2ce173b714bed"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3522",
+      "title": "EHAX CTF 2027",
+      "category": "ctf",
+      "description": "EHAX CTF 2026 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to reach the top of the scoreboard. Discord Link :- https://discord.gg/ESC9kx4dMJ",
+      "organizer": "EHAX",
+      "location": "Online",
+      "url": "https://ctf.ehax.in/",
+      "starts_at": "2027-02-27T06:30:00.000Z",
+      "ends_at": "2027-02-28T18:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "27e4d04fbbf6c7b06c554aaec3ce03cd3d69c051"
     }
   ]
 }
