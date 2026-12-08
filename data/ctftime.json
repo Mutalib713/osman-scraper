@@ -198,7 +198,7 @@
       "uid": "ctftime-3516",
       "title": "pothloe CTF 2026",
       "category": "ctf",
-      "description": "",
+      "description": "TODO --- Infra sponsored by goo.gle/ctfsponsorship",
       "organizer": "pothloe cft",
       "location": "Online",
       "url": "https://pothloe.cc/",
@@ -207,7 +207,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "9b16c4d688cce662398e97c2742689b54dff888e"
+      "hash": "4c84c1c326d7c01997b092984d07b34be22ff322"
     },
     {
       "source": "ctftime",
@@ -342,7 +342,7 @@
       "uid": "ctftime-3522",
       "title": "EHAX CTF 2027",
       "category": "ctf",
-      "description": "EHAX CTF 2026 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to reach the top of the scoreboard. Discord Link :- https://discord.gg/ESC9kx4dMJ",
+      "description": "EHAX CTF 2027 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to reach the top of the scoreboard. Discord Link :- https://discord.gg/ESC9kx4dMJ",
       "organizer": "EHAX",
       "location": "Online",
       "url": "https://ctf.ehax.in/",
@@ -351,7 +351,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "27e4d04fbbf6c7b06c554aaec3ce03cd3d69c051"
+      "hash": "6fe6a746b50954d3c13b3a29bcc208c666997f16"
     }
   ]
 }
