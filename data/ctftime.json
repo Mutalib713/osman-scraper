@@ -1,22 +1,6 @@
 {
-  "count": 22,
+  "count": 21,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3367",
-      "title": "niteCTF 2026",
-      "category": "ctf",
-      "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more! Join the official discord for updates: https://discord.gg/jw8bdf3Hw4 ~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a> Prize Sponsor: <a href=\"http://dfsec.com\" target=\"_blank\">Dafaflow Security</a> • <a href=\"https://osec.io/\" target=\"_blank\">OtterSec</a> Industry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> • <a href=\"https://cyberwave.network/\" target=\"_blank\">Cyberwave</a> Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
-      "organizer": "Cryptonite",
-      "location": "Online",
-      "url": "https://nitectf.cryptonitemit.in/",
-      "starts_at": "2026-12-11T12:00:00.000Z",
-      "ends_at": "2026-12-13T12:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "6214ceec4a25741b825e4fc08921b522c7025bc5"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3498",
