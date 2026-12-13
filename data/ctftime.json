@@ -70,7 +70,7 @@
       "uid": "ctftime-3472",
       "title": "BackdoorCTF 2026",
       "category": "ctf",
-      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) - Netlas (https://netlas.io/) - TryHackMe (https://tryhackme.com/) - Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>) Gold Sponsors: - White Knight Labs (https://whiteknightlabs.com/) - Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>) - Campfire Security (https://campfiresecurity.dk/) Silver Sponsor: - Altered Security (https://www.alteredsecurity.com/) Infrastructure Sponsored by: - Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>) Happy Hacking!",
+      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) - Netlas (https://netlas.io/) - TryHackMe (https://tryhackme.com/) - Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>) Gold Sponsors: - White Knight Labs (https://whiteknightlabs.com/) - Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>) - Campfire Security (https://campfiresecurity.dk/) Silver Sponsor: - Altered Security (https://www.alteredsecurity.com/) Infrastructure Sponsored by: - Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>) Happy Hacking!",
       "organizer": "InfoSecIITR",
       "location": "Online",
       "url": "https://backdoor.infoseciitr.in/",
@@ -79,7 +79,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "99cefb6b083c8f25204a8bc8d2b1065c71514447"
+      "hash": "7696bfdbbd0aad84408f79c2a79208be8c44d96f"
     },
     {
       "source": "ctftime",
