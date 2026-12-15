@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 21,
   "events": [
     {
       "source": "ctftime",
@@ -9,13 +9,13 @@
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more. Organized by Shellmates Club. Infra sponsored by https://goo.gle/ctfsponsorship Note: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
       "organizer": "sarrus",
       "location": "Online",
-      "url": "https://shellmates.club/",
+      "url": "https://bsides-algiers-2k26.shellmates.club/",
       "starts_at": "2026-12-17T19:00:00.000Z",
       "ends_at": "2026-12-19T07:00:00.000Z",
       "tags": [
         "jeopardy"
       ],
-      "hash": "bd2562914724968b61198770ebd81102c780f90a"
+      "hash": "929f387221c3cccc80fab27f38fc5eff448621e2"
     },
     {
       "source": "ctftime",
@@ -80,6 +80,22 @@
         "jeopardy"
       ],
       "hash": "7696bfdbbd0aad84408f79c2a79208be8c44d96f"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3537",
+      "title": "Synchrony Infosec University Hackathon 2026",
+      "category": "ctf",
+      "description": "We are excited to announce the return of the Infosec University Hackathon 2026, hosted by Synchrony. At Synchrony, we are dedicated to empowering the next generation of cybersecurity professionals and this hackathon is your gateway to step into that future & compete with the best, and win 5+ Lakhs. You could also get an opportunity to intern with Synchrony, with a chance to transition into a full-time role. ⏳ Last Date to Register: 18 December 2026 Qualifier Round: 20 December 2026 Grand Finale: 03 January 2027",
+      "organizer": "Synchrony Infosec University Hackathon",
+      "location": "Online",
+      "url": "https://syfinfosechackathon.org/",
+      "starts_at": "2026-12-20T00:00:00.000Z",
+      "ends_at": "2027-01-03T00:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "d3c56fd8590b66e80c60b1e4038f992432321bd1"
     },
     {
       "source": "ctftime",
@@ -163,10 +179,26 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3542",
+      "title": "BearcatCTF 2027",
+      "category": "ctf",
+      "description": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes only for those participating in person. See our site for more information..",
+      "organizer": "Cyber@UC",
+      "location": "Online",
+      "url": "https://bearcatctf.io/",
+      "starts_at": "2027-01-06T17:00:00.000Z",
+      "ends_at": "2027-01-07T17:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "5a5571a457d39b985a5fb9f3220030fa7ab2d01f"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3508",
       "title": "UofTCTF 2027",
       "category": "ctf",
-      "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4mQP8Tk3JE",
+      "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4mQP8Tk3JE Infra sponsored by goo.gle/ctfsponsorship",
       "organizer": "UofTCTF",
       "location": "Online",
       "url": "https://ctf.uoftctf.org/",
@@ -175,7 +207,23 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "66940e65fdc3731730d54affb2f86e42d77d49a9"
+      "hash": "239798190e52c94ebfeed50ec6e1a05ed1862aee"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3514",
+      "title": "JordanSec CTF 2027",
+      "category": "ctf",
+      "description": "JordanSec CTF 2027 | Online Qualifiers Get ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team. Experience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit. Compete against teams worldwide for massive cash prizes and valuable physical rewards. The top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan. Real Scenarios. Real Challenges. Real Competition. Event Url : https://labs.rsec.uk/events/jordansec-ctf Team website : https://jordansec.org",
+      "organizer": "JordanSec",
+      "location": "Online",
+      "url": "https://ctf.jordansec.org/",
+      "starts_at": "2027-01-15T12:00:00.000Z",
+      "ends_at": "2027-01-16T12:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "0d6784eda801a156044f0576980c2fe0724d9693"
     },
     {
       "source": "ctftime",
@@ -272,6 +320,22 @@
         "jeopardy"
       ],
       "hash": "6fe6a746b50954d3c13b3a29bcc208c666997f16"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3458",
+      "title": "JerseyCTF VII",
+      "category": "ctf",
+      "description": "Locations: - Online if unable to attend in-person - In-Person @ NJIT Campus Center Ballroom, Newark, New Jersey JerseyCTF is a beginner-friendly Capture the Flag competition that aims to inspire interest in cybersecurity. This competition is hosted by the NJIT Information & Cybersecurity Club, the NJIT Chapter of ACM, and the NJIT SCI program. It is geared towards students, beginners, and professionals alike. JerseyCTF provides participants with jeopardy-style questions in categories including cryptography, forensics, binary exploitation/reversing, open-source intelligence, and web exploitation. This CTF is held hybrid - with attendance virtually or in-person on NJIT's campus in Newark, New Jersey, USA.",
+      "organizer": "Highlander Hackers",
+      "location": "Online",
+      "url": "https://ctf.jerseyctf.com/",
+      "starts_at": "2027-03-13T17:00:00.000Z",
+      "ends_at": "2027-03-14T16:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "a968ea137a690a5b8622d04693b1eddb74068e15"
     }
   ]
 }
