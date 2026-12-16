@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 23,
   "events": [
     {
       "source": "ctftime",
@@ -83,19 +83,19 @@
     },
     {
       "source": "ctftime",
-      "uid": "ctftime-3537",
-      "title": "Synchrony Infosec University Hackathon 2026",
+      "uid": "ctftime-3543",
+      "title": "Sherlock'd CTF 2026 Qualifiers",
       "category": "ctf",
-      "description": "We are excited to announce the return of the Infosec University Hackathon 2026, hosted by Synchrony. At Synchrony, we are dedicated to empowering the next generation of cybersecurity professionals and this hackathon is your gateway to step into that future & compete with the best, and win 5+ Lakhs. You could also get an opportunity to intern with Synchrony, with a chance to transition into a full-time role. ⏳ Last Date to Register: 18 December 2026 Qualifier Round: 20 December 2026 Grand Finale: 03 January 2027",
-      "organizer": "Synchrony Infosec University Hackathon",
+      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
+      "organizer": "GDG RVCE",
       "location": "Online",
-      "url": "https://syfinfosechackathon.org/",
-      "starts_at": "2026-12-20T00:00:00.000Z",
-      "ends_at": "2027-01-03T00:00:00.000Z",
+      "url": "https://sherlockdgdg.vercel.app/",
+      "starts_at": "2026-12-20T04:30:00.000Z",
+      "ends_at": "2026-12-20T16:30:00.000Z",
       "tags": [
         "jeopardy"
       ],
-      "hash": "d3c56fd8590b66e80c60b1e4038f992432321bd1"
+      "hash": "a97fec755f058f826aabe3d34e71be3413f48b5b"
     },
     {
       "source": "ctftime",
@@ -224,6 +224,38 @@
         "jeopardy"
       ],
       "hash": "0d6784eda801a156044f0576980c2fe0724d9693"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3544",
+      "title": "Entropy CTF",
+      "category": "ctf",
+      "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.",
+      "organizer": "Rare Byte Hub",
+      "location": "Online",
+      "url": "https://ctf.rarebytehub.com/events/entropy",
+      "starts_at": "2027-01-16T12:00:00.000Z",
+      "ends_at": "2027-01-17T12:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "2a87bdc17165594ea95f9009b8a6c566f9b21be1"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3545",
+      "title": "QUESTCON CTF 2027",
+      "category": "ctf",
+      "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER. QUESTCON CTF 2027 is a 24-hour international online Jeopardy-style Capture The Flag competition organized by the OWASP Student Chapter, PCCoE, Pune, India. The competition is open to cybersecurity enthusiasts worldwide, from beginners to experienced players. EVENT DETAILS - Start: 23 January 2027, 10:00 AM IST (04:30 UTC) - End: 24 January 2027, 10:00 AM IST (04:30 UTC) - Duration: 24 hours - Format: Jeopardy - Mode: Online - Team Size: 1–5 members - Registration Deadline: 22 January 2027 CHALLENGE CATEGORIES - Web Security - Cryptography - Digital Forensics - Reverse Engineering - Binary Exploitation - OSINT - Steganography - AI Security - Miscellaneous PRIZE POOL Total Cash Prize Pool: ₹15,000 INR - First Place: ₹7,000 - Second Place: ₹5,000 - Third Place: ₹3,000 SPONSORS & PARTNERS - State Street - IITB Trust Lab REGISTRATION & COMMUNITY Official Website: https://questcon.ctf7.com/ Registration: https://questcon.ctf7.com/console/ Discord: https://discord.gg/9BpjC2TxeK WhatsApp Community: https://chat.whatsapp.com/E8QvjRPKpu901NczkOG0nh LinkedIn: https://in.linkedin.com/company/owasp-student-chapter-pccoe CONTACT Email: owasp@pccoepune.org Think Beyond Limits. Hack the Challenge. Capture the Flag.",
+      "organizer": "OWASP_PCCOE-CORE",
+      "location": "Online",
+      "url": "https://questcon.ctf7.com/",
+      "starts_at": "2027-01-23T04:30:00.000Z",
+      "ends_at": "2027-01-24T04:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "e6bbea2b1eeca974198d5fb19e567af06cbede43"
     },
     {
       "source": "ctftime",
