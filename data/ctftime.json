@@ -6,16 +6,16 @@
       "uid": "ctftime-3475",
       "title": "BSides Algiers 2026",
       "category": "ctf",
-      "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more. Organized by Shellmates Club. Infra sponsored by https://goo.gle/ctfsponsorship Note: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
+      "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more. Organized by Shellmates Club. Infra sponsored by https://goo.gle/ctfsponsorship Note: The CTF will be both onsite and online, but only Algerian teams can play onsite. Join the discord server: https://discord.gg/beHeXGtsB",
       "organizer": "sarrus",
       "location": "Online",
-      "url": "https://bsides-algiers-2k26.shellmates.club/",
+      "url": "https://bsides.shellmates.club/",
       "starts_at": "2026-12-17T19:00:00.000Z",
       "ends_at": "2026-12-19T07:00:00.000Z",
       "tags": [
         "jeopardy"
       ],
-      "hash": "929f387221c3cccc80fab27f38fc5eff448621e2"
+      "hash": "d903ddbfad1a3c630186ed9e9cace95c46e36729"
     },
     {
       "source": "ctftime",
@@ -86,7 +86,7 @@
       "uid": "ctftime-3543",
       "title": "Sherlock'd CTF 2026 Qualifiers",
       "category": "ctf",
-      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
+      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Discord server: https://discord.gg/yUwBZqG75X Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
       "organizer": "GDG RVCE",
       "location": "Online",
       "url": "https://sherlockdgdg.vercel.app/",
@@ -95,14 +95,14 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "a97fec755f058f826aabe3d34e71be3413f48b5b"
+      "hash": "5b1afcf152e4a68c8f97e53420702e01ba2bb177"
     },
     {
       "source": "ctftime",
       "uid": "ctftime-3429",
       "title": "idktheCTF 2026",
       "category": "ctf",
-      "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity. No team size limit.",
+      "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit. OVER $39,800 IN ESTIMATED PRIZE VALUE! Compete across a variety of cybersecurity categories, including: * Binary Exploitation * Reverse Engineering * Web * Cryptography * Forensics * OSINT * Programming (maybe)",
       "organizer": "idktheflag",
       "location": "Online",
       "url": "http://ctf.idktheflag.sh/",
@@ -111,7 +111,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "3083e01c60e858e8fe2782d03e1e2ce1d5890e10"
+      "hash": "7695efdfb7713ce29b484e3fcfa22b447db71795"
     },
     {
       "source": "ctftime",
