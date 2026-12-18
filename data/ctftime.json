@@ -1,22 +1,6 @@
 {
-  "count": 23,
+  "count": 22,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3475",
-      "title": "BSides Algiers 2026",
-      "category": "ctf",
-      "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more. Organized by Shellmates Club. Infra sponsored by https://goo.gle/ctfsponsorship Note: The CTF will be both onsite and online, but only Algerian teams can play onsite. Join the discord server: https://discord.gg/beHeXGtsB",
-      "organizer": "sarrus",
-      "location": "Online",
-      "url": "https://bsides.shellmates.club/",
-      "starts_at": "2026-12-17T19:00:00.000Z",
-      "ends_at": "2026-12-19T07:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "d903ddbfad1a3c630186ed9e9cace95c46e36729"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3523",
@@ -86,7 +70,7 @@
       "uid": "ctftime-3543",
       "title": "Sherlock'd CTF 2026 Qualifiers",
       "category": "ctf",
-      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Discord server: https://discord.gg/yUwBZqG75X Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
+      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Discord server: https://discord.gg/yUwBZqG75X Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️ Sponsored by: n8n",
       "organizer": "GDG RVCE",
       "location": "Online",
       "url": "https://sherlockdgdg.vercel.app/",
@@ -95,7 +79,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "5b1afcf152e4a68c8f97e53420702e01ba2bb177"
+      "hash": "a0583060592744b178d0e7b083ae5dc6a154cbc9"
     },
     {
       "source": "ctftime",
