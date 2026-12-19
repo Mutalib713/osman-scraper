@@ -1,70 +1,6 @@
 {
-  "count": 22,
+  "count": 19,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3523",
-      "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
-      "category": "ctf",
-      "description": "Root the Night is a two-hour, on-site team CTF hosted by the OffSec UAE Chapter as part of our community night in Dubai. It is open to all skill levels, whether you're working toward your first OffSec certification or already have a few. Format Teams of up to 3 members get five boot2root machines ranging from Easy to Hard, all going live at 6:00 PM GST. Each machine has a user flag (initial access) and a root flag (full compromise), scored separately, so every bit of progress counts toward the leaderboard. Areas covered - Enumeration and reconnaissance - Web application exploitation - Linux and Windows privilege escalation - Active Directory Rules The use of AI tools (ChatGPT, Claude, Copilot or any other LLM) is strictly banned. Teams found using AI will be disqualified. Event details Date: 18 December 2026 Doors open: 5:45 PM GST, CTF runs 6:00 PM to 8:00 PM GST, event ends 8:30 PM GST Venue: in5 Tech, King Salman Bin Abdulaziz Al Saud St, near the Tram Station and Al Sufouh, Dubai, UAE",
-      "organizer": "OffSec UAE Chapter",
-      "location": "UAE, Dubai",
-      "url": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
-      "starts_at": "2026-12-18T14:00:00.000Z",
-      "ends_at": "2026-12-18T16:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "61bbf783700a09c106d2c97f393435649f1bf413"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3520",
-      "title": "Securinets CTF Finals 2026",
-      "category": "ctf",
-      "description": "Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026. 20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the MENA bracket and the top 10 of the international bracket. The quals, held online on October 17–18, 2026, gathered 2,715 players in 1,072 teams from 88 countries. Format: this year's finals come with a brand-new format. We are keeping the details under wraps for now, so stay tuned! Sponsored by ITVT, Yogosha, Hex-Rays, VamiSec, Altered Security, CyberDefenders, Hackviser, No Starch Press, .xyz, Orange Tunisie, TryHackMe and Caido. More information: https://ctf.securinets.tn",
-      "organizer": "Securinets",
-      "location": "INSAT University, Tunis, Tunisia",
-      "url": "https://ctf.securinets.tn/",
-      "starts_at": "2026-12-19T08:00:00.000Z",
-      "ends_at": "2026-12-20T19:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "ff7a7e470ef501a71d023d1210a68e44f48b25f9"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3490",
-      "title": "Cyber Ninja CTF 2026 - BLACKOUT",
-      "category": "ctf",
-      "description": "RÉSERVÉ UNIQUEMENT AUX LYCÉENS # Cyber Ninja CTF 2026 – BLACKOUT Gardez Paris allumé ! Le Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France. Cette année, un mystérieux hacker surnommé « Lights-Out » menace les infrastructures critiques de Paris : métro, électricité, réseaux de communication et distribution d'eau. Votre mission : résoudre des challenges de cybersécurité, récupérer des flags, découvrir des indices cachés et arrêter Lights-Out avant que Paris ne soit plongé dans le noir. ## Dates et déroulement Qualifications en ligne - Début : samedi 19 décembre 2026 à 10h (heure de Paris) - Fin : dimanche 20 décembre 2026 à 10h (heure de Paris) - Durée : 24 heures - Format : Jeopardy - Participation : individuelle et gratuite Finale en présentiel - Date : samedi 16 janvier 2027 - Lieu : campus OTERIA, région parisienne - Participants : les 80 meilleurs des qualifications éligibles - Invité spécial : V2F, youtubeur spécialisé en cybersécurité ## Les challenges Une cinquantaine de flags répartis dans 9 catégories : - Web : exploitation de vulnérabilités Web - PWN : exploitation de programmes binaires - Reverse Engineering : rétro-ingénierie - Crypto : cryptographie - OSINT : recherche en sources ouvertes - DFIR : investigation numérique et réponse aux incidents - Hardware : sécurité matérielle - Programming : programmation - Misc : challenges divers Trois niveaux de difficulté sont proposés : débutant, intermédiaire et confirmé. Aucune expérience préalable en cybersécurité n'est nécessaire pour participer. ## Un scénario immersif : BLACKOUT Pendant les qualifications, certains flags permettront de débloquer des éléments du dossier « Lights-Out » : messages interceptés, photographies, notes manuscrites et indices cachés. Ces informations pourront aider les participants à progresser dans les challenges et à découvrir les prochaines cibles du hac",
-      "organizer": "OteriHack",
-      "location": "Online",
-      "url": "https://www.cyber-ninja-ctf.fr/",
-      "starts_at": "2026-12-19T09:00:00.000Z",
-      "ends_at": "2026-12-20T09:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "b061cc4f97036efd14375b526ce784c6eca527a2"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3472",
-      "title": "BackdoorCTF 2026",
-      "category": "ctf",
-      "description": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) - Netlas (https://netlas.io/) - TryHackMe (https://tryhackme.com/) - Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>) Gold Sponsors: - White Knight Labs (https://whiteknightlabs.com/) - Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>) - Campfire Security (https://campfiresecurity.dk/) Silver Sponsor: - Altered Security (https://www.alteredsecurity.com/) Infrastructure Sponsored by: - Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>) Happy Hacking!",
-      "organizer": "InfoSecIITR",
-      "location": "Online",
-      "url": "https://backdoor.infoseciitr.in/",
-      "starts_at": "2026-12-19T12:00:00.000Z",
-      "ends_at": "2026-12-20T12:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "7696bfdbbd0aad84408f79c2a79208be8c44d96f"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3543",
@@ -73,13 +9,29 @@
       "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Discord server: https://discord.gg/yUwBZqG75X Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️ Sponsored by: n8n",
       "organizer": "GDG RVCE",
       "location": "Online",
-      "url": "https://sherlockdgdg.vercel.app/",
+      "url": "https://sherlockd.gdgrvce.club/",
       "starts_at": "2026-12-20T04:30:00.000Z",
       "ends_at": "2026-12-20T16:30:00.000Z",
       "tags": [
         "jeopardy"
       ],
-      "hash": "a0583060592744b178d0e7b083ae5dc6a154cbc9"
+      "hash": "d3ca165b6921e2f95c36b0743866fa9c51b0d92c"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3540",
+      "title": "Operacion Carbon 2026",
+      "category": "ctf",
+      "description": "60-hour online CTF where all twelve challenges are AI security: LLMs, agents and AI applications as part of the vulnerability chain. Open to players from Spain. Platform in English and Spanish.",
+      "organizer": "elhackereticoAI",
+      "location": "Online",
+      "url": "https://operacioncarbon.elhackeretico.com/",
+      "starts_at": "2026-12-25T08:00:00.000Z",
+      "ends_at": "2026-12-27T22:59:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "7e9703425e785b685d89e45618541fb238740d3d"
     },
     {
       "source": "ctftime",
