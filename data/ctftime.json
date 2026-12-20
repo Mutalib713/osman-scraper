@@ -1,22 +1,6 @@
 {
-  "count": 19,
+  "count": 25,
   "events": [
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3543",
-      "title": "Sherlock'd CTF 2026 Qualifiers",
-      "category": "ctf",
-      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Discord server: https://discord.gg/yUwBZqG75X Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 December 2026 Timings: 10 AM - 10 PM IST (UTC: 4:30 AM - 4:30 PM) Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round. Round 2: Offline Finale: Date: 30 January 2027 Venue: RV College of Engineering, Bengaluru Gather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️ Sponsored by: n8n",
-      "organizer": "GDG RVCE",
-      "location": "Online",
-      "url": "https://sherlockd.gdgrvce.club/",
-      "starts_at": "2026-12-20T04:30:00.000Z",
-      "ends_at": "2026-12-20T16:30:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "d3ca165b6921e2f95c36b0743866fa9c51b0d92c"
-    },
     {
       "source": "ctftime",
       "uid": "ctftime-3540",
@@ -51,6 +35,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3548",
+      "title": "BYPASS CTF 2026–27 Qualifiers",
+      "category": "ctf",
+      "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges. The top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted. Register on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647 No flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.",
+      "organizer": "ISDF AIT",
+      "location": "Online",
+      "url": "https://bypassctf.isdf.tech/",
+      "starts_at": "2026-12-26T05:00:00.000Z",
+      "ends_at": "2026-12-27T17:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "439e34b7a909e2247ec6fcd3a80121d27707f1d5"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3062",
       "title": "ASIS CTF Finals 2026",
       "category": "ctf",
@@ -80,6 +80,22 @@
         "jeopardy"
       ],
       "hash": "4c84c1c326d7c01997b092984d07b34be22ff322"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3547",
+      "title": "AutoReply CTF 2026",
+      "category": "ctf",
+      "description": "# AutoReply CTF 2026 AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges. **Challenge Categories:** - Web Exploitation - Digital Forensics (DFIR) - Reverse Engineering - Binary Exploitation (Pwn) - Cryptography - OSINT - Steganography - Miscellaneous **Competition Schedule:** - **Date:** December 28, 2026 - **Start Time:** 12:00 PM (GMT+3) - **End Time:** December 29, 2026 12:00 PM (GMT+3) - **Duration:** 24 Hours **Our Sponsors:** - SkillBit Academy - Knight Squad Academy - XYZ Special thanks to our sponsors for supporting AutoReply CTF 2026 and empowering the cybersecurity community. Get ready to hack, investigate, decode, and conquer the leaderboard. Infra sponsored by goo.gle/ctfsponsorship **Happy Hacking & Good Luck!** Discord Server : https://discord.gg/2PG6wQXZS",
+      "organizer": "Auto Reply",
+      "location": "Online",
+      "url": "https://autoreplypro.xyz/",
+      "starts_at": "2026-12-28T09:00:00.000Z",
+      "ends_at": "2026-12-29T09:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "334950b73d6217f7e803add1c4f6e0f053aa355b"
     },
     {
       "source": "ctftime",
@@ -147,6 +163,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3549",
+      "title": "New Year CTF 2027",
+      "category": "ctf",
+      "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many. This year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage). The qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN. Teams of 1 to 5 people are eligible to participate. Please register at our website http://ctf-spcs.mf.grsu.by",
+      "organizer": "Beavers0",
+      "location": "Online",
+      "url": "http://ctf-spcs.mf.grsu.by/",
+      "starts_at": "2027-01-09T09:00:00.000Z",
+      "ends_at": "2027-01-10T09:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "c69f46dbf6dc00171bc575c4cbb609d3321271d8"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3514",
       "title": "JordanSec CTF 2027",
       "category": "ctf",
@@ -176,6 +208,22 @@
         "jeopardy"
       ],
       "hash": "2a87bdc17165594ea95f9009b8a6c566f9b21be1"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3546",
+      "title": "Black Owl 2027 - Parcours initié",
+      "category": "ctf",
+      "description": "Black Owl is a 4-hour onsite Jeopardy CTF organized by Polybreach, the cybersecurity student association of Polytech Dijon (France). The 2027 edition is the third one and welcomes 250 players in teams of 4. Two tracks are available: Beginner and Advanced. Challenges cover web, crypto, forensics, reverse engineering, pwn and, new this year, a dedicated hardware category with its own prize. The competition runs on the Root-Me PRO platform. The day starts with talks in the morning, followed by the CTF from 13:30 to 17:30 (Paris time). The scoreboard is anonymized and frozen during the last hour, then revealed at the closing ceremony. Participation is onsite only, in Dijon. Registration is per team on the official website. A special thank you to our sponsors and partners We would like to express our sincere gratitude to all our sponsors and partners for their trust, generosity, and commitment to the cybersecurity community. Their invaluable support makes Black Owl 2027 possible and allows us to offer an unforgettable experience to all participants. A special thank you to: - Polytech Dijon - Les Moulins du Dev - IT-Gnosis - Root-Me PRO - Thunot Conseils - N-CyberExpertise - LCL - Emblem Dijon - o2switch - S.T. Dupont - Crous Bourgogne-Franche-Comté Thanks to their support, we are able to bring together students, cybersecurity enthusiasts, and professionals for a day of learning, networking, and competition.",
+      "organizer": "PolyBreach",
+      "location": "France, Dijon",
+      "url": "https://blackowl.fr/",
+      "starts_at": "2027-01-16T12:30:00.000Z",
+      "ends_at": "2027-01-16T16:30:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "79915bbda902f0705f9387cdcf494e0d5a11eb65"
     },
     {
       "source": "ctftime",
@@ -227,6 +275,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3538",
+      "title": "HackDay 2027 - Qualifications",
+      "category": "ctf",
+      "description": "Heads up: the CTF starts at 20:00 Paris time (19:00 UTC). Join our Discord: https://discord.gg/Wq6qsWnFfA HackDay is a French cybersecurity CTF for students, organised for the 6th year by ESIEESPACE, the student association of ESIEE Paris. Online qualifications: from Friday 29 January 2027, 20:00, to Sunday 31 January 2027, 20:00 (Paris time). Registration opens soon on https://hackday.fr/ The 25 best teams will be invited to the on-site final at ESIEE Paris (Noisy-le-Grand, France) on 12-13 March 2027. Categories: Crypto, Forensics, Hardware, Web, Pwn, Reverse, Steganography, OSINT and more. Prizes worth €7,000 for the finalists, including cash prizes and professional certifications.",
+      "organizer": "HackDayCTF",
+      "location": "Online",
+      "url": "https://hackday.fr/",
+      "starts_at": "2027-01-29T19:00:00.000Z",
+      "ends_at": "2027-01-31T19:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "4cd22e0687f31d365587e819db8177932e767c40"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3533",
       "title": "BITSCTF 2027",
       "category": "ctf",
@@ -259,6 +323,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3550",
+      "title": "GCC CTF 2027",
+      "category": "ctf",
+      "description": "Le GCC CTF est de retour en 2027 dans un format en présentiel où l'IA est interdite. Par équipe de 5, résolvez des challenges dans les catégories suivantes : Crypto, Forensic, Misc, OSINT, Reverse, Pentest (AD & Linux), Pwn, Web.",
+      "organizer": "Galette Cidre CTF",
+      "location": "ENSIBS, Vannes",
+      "url": "https://ctf.gcc-ensibs.fr/",
+      "starts_at": "2027-02-20T20:00:00.000Z",
+      "ends_at": "2027-02-21T06:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "f7a0c5a23c5c70400a538bda5f2d39b3a3497d72"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3528",
       "title": "NullOrigin CTF Qualifier 2027: Space Edition",
       "category": "ctf",
@@ -288,6 +368,22 @@
         "jeopardy"
       ],
       "hash": "6fe6a746b50954d3c13b3a29bcc208c666997f16"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3539",
+      "title": "HackDay 2027 - Finale",
+      "category": "ctf",
+      "description": "On-site final of HackDay 2027, for the 25 best teams of the online qualifications (29-31 January 2027). Venue: ESIEE Paris, 2 boulevard Blaise Pascal, 93160 Noisy-le-Grand, France. Dates: from Friday 12 March 2027, 20:00, to Saturday 13 March 2027, 20:00 (Paris time). Talks by our partners, job and internship meetings, and prizes worth €7,000 for the finalists, including cash prizes and professional certifications. Join our Discord: https://discord.gg/Wq6qsWnFfA",
+      "organizer": "HackDayCTF",
+      "location": "Noisy-le-Grand, France",
+      "url": "https://hackday.fr/",
+      "starts_at": "2027-03-12T19:00:00.000Z",
+      "ends_at": "2027-03-13T19:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "9be52353e8aa39d25492ca22e2f7c46333fd4995"
     },
     {
       "source": "ctftime",
