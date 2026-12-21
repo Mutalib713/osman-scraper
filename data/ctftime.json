@@ -38,32 +38,16 @@
       "uid": "ctftime-3548",
       "title": "BYPASS CTF 2026–27 Qualifiers",
       "category": "ctf",
-      "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges. The top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted. Register on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647 No flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.",
+      "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges. The top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted. Register on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647 No flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules. Whatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
       "organizer": "ISDF AIT",
       "location": "Online",
-      "url": "https://bypassctf.isdf.tech/",
+      "url": "https://unstop.com/o/Yj1aRyi",
       "starts_at": "2026-12-26T05:00:00.000Z",
       "ends_at": "2026-12-27T17:00:00.000Z",
       "tags": [
         "jeopardy"
       ],
-      "hash": "439e34b7a909e2247ec6fcd3a80121d27707f1d5"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3062",
-      "title": "ASIS CTF Finals 2026",
-      "category": "ctf",
-      "description": "ASIS CTF Finals 2026",
-      "organizer": "ASIS",
-      "location": "Online",
-      "url": "https://asisctf.com/",
-      "starts_at": "2026-12-27T14:00:00.000Z",
-      "ends_at": "2026-12-28T14:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "784d786ebe3a9f73a6adf52b1c66007c90634854"
+      "hash": "b993516bde0a92b559d6056db70c0e7dbb527f09"
     },
     {
       "source": "ctftime",
@@ -400,6 +384,22 @@
         "jeopardy"
       ],
       "hash": "a968ea137a690a5b8622d04693b1eddb74068e15"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3481",
+      "title": "Undutmaning 2027",
+      "category": "ctf",
+      "description": "A CTF created as a joint effort between Sweden's intelligence organizations: * Swedish Military Intelligence and Security Service (MUST) * Swedish Security Services (SÄPO) * National Defence Radio Establishment (FRA) The CTF will consist of 24 challenges and will be open for 8 hours, between 12:00 and 20:00 local time. The CTF is not a first-blood competition but uses weight based scoring. Categories: crypto, web, pwn, reverse, forensics, programming, misc CTF information, challenge descriptions, etc. will be presented mainly in Swedish.",
+      "organizer": "Undutmaning",
+      "location": "Online",
+      "url": "https://undutmaning.se/",
+      "starts_at": "2027-03-20T11:00:00.000Z",
+      "ends_at": "2027-03-20T19:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "ad5adbcd0ea0dd90c7379f7fbb3309f750022eff"
     }
   ]
 }
