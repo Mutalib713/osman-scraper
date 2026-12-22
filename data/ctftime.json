@@ -70,7 +70,7 @@
       "uid": "ctftime-3547",
       "title": "AutoReply CTF 2026",
       "category": "ctf",
-      "description": "# AutoReply CTF 2026 AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges. **Challenge Categories:** - Web Exploitation - Digital Forensics (DFIR) - Reverse Engineering - Binary Exploitation (Pwn) - Cryptography - OSINT - Steganography - Miscellaneous **Competition Schedule:** - **Date:** December 28, 2026 - **Start Time:** 12:00 PM (GMT+3) - **End Time:** December 29, 2026 12:00 PM (GMT+3) - **Duration:** 24 Hours **Our Sponsors:** - SkillBit Academy - Knight Squad Academy - XYZ Special thanks to our sponsors for supporting AutoReply CTF 2026 and empowering the cybersecurity community. Get ready to hack, investigate, decode, and conquer the leaderboard. Infra sponsored by goo.gle/ctfsponsorship **Happy Hacking & Good Luck!** Discord Server : https://discord.gg/2PG6wQXZS",
+      "description": "# AutoReply CTF 2026 AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges. **Challenge Categories:** - Web Exploitation - Digital Forensics (DFIR) - Reverse Engineering - Binary Exploitation (Pwn) - Cryptography - OSINT - Steganography - Miscellaneous **Competition Schedule:** - **Date:** December 28, 2026 - **Start Time:** 12:00 PM (GMT+3) - **End Time:** December 29, 2026 12:00 PM (GMT+3) - **Duration:** 24 Hours Get ready to hack, investigate, decode, and conquer the leaderboard. Infra sponsored by goo.gle/ctfsponsorship **Happy Hacking & Good Luck!** Discord Server : https://discord.gg/2PG6wQXZS",
       "organizer": "Auto Reply",
       "location": "Online",
       "url": "https://autoreplypro.xyz/",
@@ -79,7 +79,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "334950b73d6217f7e803add1c4f6e0f053aa355b"
+      "hash": "f5f2ac1d97718d68f7f1ab68d375d334bf5b1eb9"
     },
     {
       "source": "ctftime",
