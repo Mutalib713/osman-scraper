@@ -1,5 +1,5 @@
 {
-  "count": 25,
+  "count": 27,
   "events": [
     {
       "source": "ctftime",
@@ -291,6 +291,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3560",
+      "title": "B3alth Cyber Warfare 2027",
+      "category": "ctf",
+      "description": "B3alth Cyber Warfare 2027 is a 12-hour international Attack-Defense CTF organised by B3alth S3ciety in partnership with Cyber Chief Circle, hosted on G24Sec. Every team runs three vulnerable services and attacks the same services on every other team. Flags rotate every round. Your score combines attack points, defence points and service availability, so patch fast and keep your services up. **Format** - Online Attack-Defense, open internationally - Teams of exactly 5 members (roster locks before check-in) - Flag format: b3s{...} - Free entry - Prizes: to be announced **Schedule (UTC)** - Registration closes: 4 Feb 2027, 20:59 (23:59 EAT) - Start: 5 Feb 2027, 19:00 (22:00 EAT) - End: 6 Feb 2027, 07:00 (10:00 EAT) Register: https://warfare.b3alth.space (uses a G24Sec account) Rules: https://warfare.b3alth.space/rules Approved teams receive arena and VPN access instructions after check-in. Organised by B3alth S3ciety x Cyber Chief Circle. Hosted on G24Sec. Partner: Nirvana Labs.",
+      "organizer": "B3alth S3ciety",
+      "location": "Online",
+      "url": "https://warfare.b3alth.space/",
+      "starts_at": "2027-02-05T19:00:00.000Z",
+      "ends_at": "2027-02-06T07:00:00.000Z",
+      "tags": [
+        "attack-defense"
+      ],
+      "hash": "12c3f67ba86e6c3f931c65af72dd661f9988c5a1"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3515",
       "title": "LA CTF 2027",
       "category": "ctf",
@@ -320,6 +336,22 @@
         "jeopardy"
       ],
       "hash": "f7a0c5a23c5c70400a538bda5f2d39b3a3497d72"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3561",
+      "title": "FluffyOtterCTF",
+      "category": "ctf",
+      "description": "FluffyOtterCTF will be hosting its inaugural season in 2027! The FluffyOtter team, along with its otter overlords, is delighted to welcome you to a weekend of hack-ing, rev-ing and pwn-ing! The organising team was brought together by shared goals of improving opportunities and accessibility for the world’s youth in cybersecurity and tech-related industries. Thus, this year’s challenges are specially tailored for beginners. However, we encourage participants of all backgrounds and skill levels to join and have fun (how can you resist our alluring otters?). Medium: Online Date: 26th - 28th February 2027 Note: We're looking for sponsors! Please contact us at admin@fluffyotterc.tf",
+      "organizer": "fluffyotters",
+      "location": "Online",
+      "url": "http://fluffyotterc.tf/",
+      "starts_at": "2027-02-26T04:00:00.000Z",
+      "ends_at": "2027-02-28T16:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "238eb6abb86a186b07ab2a4f40e397294e673be9"
     },
     {
       "source": "ctftime",
