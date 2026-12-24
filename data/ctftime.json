@@ -1,5 +1,5 @@
 {
-  "count": 27,
+  "count": 29,
   "events": [
     {
       "source": "ctftime",
@@ -16,6 +16,22 @@
         "jeopardy"
       ],
       "hash": "7e9703425e785b685d89e45618541fb238740d3d"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3554",
+      "title": "RE:UN10N CTF - Expedition Version",
+      "category": "ctf",
+      "description": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition. The CTF covers various technical categories, including Web, Pwn, Reverse Engineering, Cryptography, Forensics, Hash Cracking and Miscellaneous. It also accommodates different levels of AI usage through three participation categories: Human, Humanoid and Cyborg. 1 team - maximum 3 players",
+      "organizer": "RE:UN10N",
+      "location": "Online",
+      "url": "https://reun10n.2026.ctf.onl/",
+      "starts_at": "2026-12-25T13:00:00.000Z",
+      "ends_at": "2026-12-26T13:00:00.000Z",
+      "tags": [
+        "hack quest"
+      ],
+      "hash": "3d34fa32e721f5b075b6d8fa074fc3ac3151976e"
     },
     {
       "source": "ctftime",
@@ -99,6 +115,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3564",
+      "title": "RedRoom",
+      "category": "ctf",
+      "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges. The competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving. The competition is organized by Securinets ISITCom. Sponsors and partners: [Add confirmed sponsor names].",
+      "organizer": "Securinets_ISITCom",
+      "location": "Tunisia, Sousse",
+      "url": "https://red-room-website.vercel.app/",
+      "starts_at": "2026-12-30T13:00:00.000Z",
+      "ends_at": "2026-12-31T13:00:00.000Z",
+      "tags": [
+        "attack-defense"
+      ],
+      "hash": "07df354f7e83adf3809733494fed1c9d5c0315d4"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3492",
       "title": "GaianSpace Perihelion CTF 2027",
       "category": "ctf",
@@ -115,26 +147,10 @@
     },
     {
       "source": "ctftime",
-      "uid": "ctftime-3542",
-      "title": "BearcatCTF 2027",
-      "category": "ctf",
-      "description": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes only for those participating in person. See our site for more information..",
-      "organizer": "Cyber@UC",
-      "location": "Online",
-      "url": "https://bearcatctf.io/",
-      "starts_at": "2027-01-06T17:00:00.000Z",
-      "ends_at": "2027-01-07T17:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "5a5571a457d39b985a5fb9f3220030fa7ab2d01f"
-    },
-    {
-      "source": "ctftime",
       "uid": "ctftime-3508",
       "title": "UofTCTF 2027",
       "category": "ctf",
-      "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4mQP8Tk3JE Infra sponsored by goo.gle/ctfsponsorship",
+      "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. LLM assistance will not be allowed. Join the event discord server: https://discord.gg/4mQP8Tk3JE Infra sponsored by goo.gle/ctfsponsorship",
       "organizer": "UofTCTF",
       "location": "Online",
       "url": "https://ctf.uoftctf.org/",
@@ -143,7 +159,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "239798190e52c94ebfeed50ec6e1a05ed1862aee"
+      "hash": "1d369dc1b7d6f0e81905ec21b3b0621386b7e026"
     },
     {
       "source": "ctftime",
@@ -208,6 +224,22 @@
         "jeopardy"
       ],
       "hash": "79915bbda902f0705f9387cdcf494e0d5a11eb65"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3562",
+      "title": "KnightCTF 2027",
+      "category": "ctf",
+      "description": "KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh. The competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges across categories such as Web Exploitation, Cryptography, Reverse Engineering, Binary Exploitation (Pwn), Digital Forensics, and more.",
+      "organizer": "Knight Squad",
+      "location": "Online",
+      "url": "https://2027.knightctf.com/",
+      "starts_at": "2027-01-20T15:00:00.000Z",
+      "ends_at": "2027-01-21T15:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "8c432ba8f634acea72a57e3c023bfdbe08136344"
     },
     {
       "source": "ctftime",
