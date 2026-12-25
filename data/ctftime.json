@@ -1,42 +1,10 @@
 {
-  "count": 29,
+  "count": 27,
   "events": [
     {
       "source": "ctftime",
-      "uid": "ctftime-3540",
-      "title": "Operacion Carbon 2026",
-      "category": "ctf",
-      "description": "60-hour online CTF where all twelve challenges are AI security: LLMs, agents and AI applications as part of the vulnerability chain. Open to players from Spain. Platform in English and Spanish.",
-      "organizer": "elhackereticoAI",
-      "location": "Online",
-      "url": "https://operacioncarbon.elhackeretico.com/",
-      "starts_at": "2026-12-25T08:00:00.000Z",
-      "ends_at": "2026-12-27T22:59:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "7e9703425e785b685d89e45618541fb238740d3d"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3554",
-      "title": "RE:UN10N CTF - Expedition Version",
-      "category": "ctf",
-      "description": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition. The CTF covers various technical categories, including Web, Pwn, Reverse Engineering, Cryptography, Forensics, Hash Cracking and Miscellaneous. It also accommodates different levels of AI usage through three participation categories: Human, Humanoid and Cyborg. 1 team - maximum 3 players",
-      "organizer": "RE:UN10N",
-      "location": "Online",
-      "url": "https://reun10n.2026.ctf.onl/",
-      "starts_at": "2026-12-25T13:00:00.000Z",
-      "ends_at": "2026-12-26T13:00:00.000Z",
-      "tags": [
-        "hack quest"
-      ],
-      "hash": "3d34fa32e721f5b075b6d8fa074fc3ac3151976e"
-    },
-    {
-      "source": "ctftime",
       "uid": "ctftime-3429",
-      "title": "idktheCTF 2026",
+      "title": "idktheCTF 2026 [$40,000 in prizes!]",
       "category": "ctf",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit. OVER $39,800 IN ESTIMATED PRIZE VALUE! Compete across a variety of cybersecurity categories, including: * Binary Exploitation * Reverse Engineering * Web * Cryptography * Forensics * OSINT * Programming (maybe)",
       "organizer": "idktheflag",
@@ -47,7 +15,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "7695efdfb7713ce29b484e3fcfa22b447db71795"
+      "hash": "bc9eb55169c9cb04c2908c7171d11555ee58280f"
     },
     {
       "source": "ctftime",
@@ -100,7 +68,7 @@
     {
       "source": "ctftime",
       "uid": "ctftime-3511",
-      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
       "category": "ctf",
       "description": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $5,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $5 MILLION+ in exclusive rewards. • 100+ global sponsors and industry leaders. • 48 hours of real-world cybersecurity challenges. • 70 teams advancing to the Grand Final in Jordan. • Exclusive rewards beyond the winning teams. ━━━━━━━━━━━━━━━━━━━━━━━━ 100% FREE • ONLINE • WORLDWIDE December 29–31, 2026 REGISTER NOW: https://voidteamjo.com/ Discord: https://discord.gg/teamvoid ONE LAST FLAG. ONE FINAL EXPLOIT. Don't just compete. Make history.",
       "organizer": "OxV01D",
@@ -111,14 +79,14 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "fb577901ddddcfdf740c5f9f442d6dcdc72b243f"
+      "hash": "e10a1ce9be57aa40d1b38e0e33b71a1cf57aae34"
     },
     {
       "source": "ctftime",
       "uid": "ctftime-3564",
       "title": "RedRoom",
       "category": "ctf",
-      "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges. The competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving. The competition is organized by Securinets ISITCom. Sponsors and partners: [Add confirmed sponsor names].",
+      "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges. The competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving. The competition is organized by Securinets ISITCom.",
       "organizer": "Securinets_ISITCom",
       "location": "Tunisia, Sousse",
       "url": "https://red-room-website.vercel.app/",
@@ -127,7 +95,7 @@
       "tags": [
         "attack-defense"
       ],
-      "hash": "07df354f7e83adf3809733494fed1c9d5c0315d4"
+      "hash": "75ab7e318c0b38478cc77497712ced9933ec3139"
     },
     {
       "source": "ctftime",
@@ -150,7 +118,7 @@
       "uid": "ctftime-3508",
       "title": "UofTCTF 2027",
       "category": "ctf",
-      "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. LLM assistance will not be allowed. Join the event discord server: https://discord.gg/4mQP8Tk3JE Infra sponsored by goo.gle/ctfsponsorship",
+      "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. LLM assistance will not be allowed. Join the event discord server: https://discord.gg/4mQP8Tk3JE Thank you to our generous sponsors, without whom we could not run this event: Dataflow Security (dfsec) is a pioneering firm specializing in vulnerability research and exploit development. We are pleased to welcome dfsec back as a Gold Sponsor of UofTCTF 2027, supporting us for the third year in a row. Website: https://dfsec.com Career opportunities: https://dfsec.com/careers Infra sponsored by goo.gle/ctfsponsorship",
       "organizer": "UofTCTF",
       "location": "Online",
       "url": "https://ctf.uoftctf.org/",
@@ -159,7 +127,7 @@
       "tags": [
         "jeopardy"
       ],
-      "hash": "1d369dc1b7d6f0e81905ec21b3b0621386b7e026"
+      "hash": "8ef0c882eed49085e7288c231500654444450940"
     },
     {
       "source": "ctftime",
