@@ -3,38 +3,6 @@
   "events": [
     {
       "source": "ctftime",
-      "uid": "ctftime-3429",
-      "title": "idktheCTF 2026 [$40,000 in prizes!]",
-      "category": "ctf",
-      "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit. OVER $39,800 IN ESTIMATED PRIZE VALUE! Compete across a variety of cybersecurity categories, including: * Binary Exploitation * Reverse Engineering * Web * Cryptography * Forensics * OSINT * Programming (maybe)",
-      "organizer": "idktheflag",
-      "location": "Online",
-      "url": "http://ctf.idktheflag.sh/",
-      "starts_at": "2026-12-26T01:00:00.000Z",
-      "ends_at": "2026-12-28T04:59:59.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "bc9eb55169c9cb04c2908c7171d11555ee58280f"
-    },
-    {
-      "source": "ctftime",
-      "uid": "ctftime-3548",
-      "title": "BYPASS CTF 2026–27 Qualifiers",
-      "category": "ctf",
-      "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges. The top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted. Register on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647 No flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules. Whatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "organizer": "ISDF AIT",
-      "location": "Online",
-      "url": "https://unstop.com/o/Yj1aRyi",
-      "starts_at": "2026-12-26T05:00:00.000Z",
-      "ends_at": "2026-12-27T17:00:00.000Z",
-      "tags": [
-        "jeopardy"
-      ],
-      "hash": "b993516bde0a92b559d6056db70c0e7dbb527f09"
-    },
-    {
-      "source": "ctftime",
       "uid": "ctftime-3516",
       "title": "pothloe CTF 2026",
       "category": "ctf",
@@ -211,6 +179,22 @@
     },
     {
       "source": "ctftime",
+      "uid": "ctftime-3496",
+      "title": "LNMHACKS CTF 2027",
+      "category": "ctf",
+      "description": "LNMHacks CTF is a Capture The Flag cybersecurity competition organized as part of LNMHacks, bringing together cybersecurity enthusiasts, ethical hackers, and aspiring security researchers to test their skills through hands-on challenges. The competition will feature challenges across multiple domains, including Web Exploitation, Binary Exploitation (Pwn), Reverse Engineering, Cryptography, Digital Forensics, OSINT, and Miscellaneous. We will also introduce Web3 and Blockchain Security challenges, giving participants an opportunity to explore emerging vulnerabilities and security concepts in decentralized technologies. Whether you're a beginner exploring cybersecurity or an experienced CTF player, LNMHacks CTF offers an exciting platform to learn, compete, collaborate, and showcase your problem-solving skills. Participants will compete for exciting prizes, recognition, and an opportunity to connect with the cybersecurity community. Powered by our sponsors and partners, who support us in promoting cybersecurity education, practical learning, and the next generation of security professionals. Get ready to hack, learn, and conquer. See you at LNMHacks CTF!",
+      "organizer": "d$Und34d0g$",
+      "location": "Online",
+      "url": "https://lnmhacks.live/",
+      "starts_at": "2027-01-22T00:00:00.000Z",
+      "ends_at": "2027-01-24T00:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "19596605b821cb6ec8ff19f88a51a4d2af227ffc"
+    },
+    {
+      "source": "ctftime",
       "uid": "ctftime-3545",
       "title": "QUESTCON CTF 2027",
       "category": "ctf",
@@ -304,6 +288,22 @@
         "attack-defense"
       ],
       "hash": "12c3f67ba86e6c3f931c65af72dd661f9988c5a1"
+    },
+    {
+      "source": "ctftime",
+      "uid": "ctftime-3563",
+      "title": "HackYCTF 2027",
+      "category": "ctf",
+      "description": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. As so, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final. There are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges. Divisions High School is for current year high-school students in Australia and New Zealand. Register with your school email address. Accounts without a school email will be moved to Open. Open is for everyone else. Difficulty 3 easy, 11 medium, 13 hard, and 3 insane challenges. Challenges may relate to recent public CVEs. Categories Web, crypto, forensics, reverse engineering, steganography, OSINT, and miscellaneous. Challenges are released in waves. Disclaimer We are not associated to the hackysecurity organisation in any way. The name \"HACKYCTF\" originates from our ctf creator HackYC's name. HackYCTF is not a typo :)",
+      "organizer": "hackyc",
+      "location": "Online",
+      "url": "https://ctf.hackyc.cc/",
+      "starts_at": "2027-02-20T01:00:00.000Z",
+      "ends_at": "2027-02-21T01:00:00.000Z",
+      "tags": [
+        "jeopardy"
+      ],
+      "hash": "b09692c30639f2e750d812a9c37e63870a74aed0"
     },
     {
       "source": "ctftime",
